@@ -1,0 +1,26 @@
+name: Publier la release
+on:
+  push:
+    tags:
+      - 'v*'
+permissions:
+  contents: write
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Créer la release à partir des fichiers de release/
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          V="${GITHUB_REF_NAME#v}"
+          notes="release/notes.md"
+          [ -f "$notes" ] || notes=/dev/null
+          gh release create "$GITHUB_REF_NAME" \
+            "release/rose-des-douze-$V.exe" \
+            "release/Rose-des-Douze-Installation-$V.exe" \
+            "release/version.json" \
+            --title "Rose des Douze $V" \
+            --notes-file "$notes"
