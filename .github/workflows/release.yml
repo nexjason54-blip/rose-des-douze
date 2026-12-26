@@ -1,8 +1,7 @@
 name: Publier la release
 on:
   push:
-    tags:
-      - 'v*'
+    branches: [main]
 permissions:
   contents: write
 jobs:
@@ -10,17 +9,22 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Créer la release à partir des fichiers de release/
+      - name: Publier si la version de release/version.json n'existe pas encore
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -e
-          V="${GITHUB_REF_NAME#v}"
-          notes="release/notes.md"
-          [ -f "$notes" ] || notes=/dev/null
-          gh release create "$GITHUB_REF_NAME" \
+          V=$(python3 -c "import json;print(json.load(open('release/version.json'))['version'])")
+          TAG="v$V"
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            echo "La release $TAG existe déjà, rien à faire."
+            exit 0
+          fi
+          notes="release/notes.md"; [ -f "$notes" ] || notes=/dev/null
+          gh release create "$TAG" \
             "release/rose-des-douze-$V.exe" \
             "release/Rose-des-Douze-Installation-$V.exe" \
             "release/version.json" \
             --title "Rose des Douze $V" \
             --notes-file "$notes"
+          echo "Release $TAG publiée."
