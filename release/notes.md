@@ -1,12 +1,15 @@
-## Nouveautés 1.93.0
+## Nouveautés 1.94.0
 
-- **Boss à délock** : Le guide en direct dit s'il est invulnérable ou vulnérable, et jusqu'à quel tour, d'après le jeu lui-même.
-- **Rituel de Kabahal** : La rune qui donne le contrôle des bras est dessinée sur le plateau, et le conseil de tour te fait finir dessus.
-- **Ventre de la Baleine** : Les glyphes violets sont dessinés, avec les cases d'où taper pour que le Protozorreur y tombe. Le tour de sa mort est affiché.
-- Conseil de tour trois fois plus rapide, avec plus d'essais à chaque calcul.
-- Mécaniques de boss affichées aussi en Expédition.
-- **Consignes des boss à délock revues sur les sorts officiels** : Durées, Vortex, Solar, Bethel, Korriandre, Sylargh, Tal Kasha.
-- **Tengu, Obsidiantre, Ben le Ripate, Kanigroula et Nidas** : Le donjon est enfin reconnu pendant le combat, avec ses challenges et sa mécanique.
-- Un boss délock était souvent encore compté comme invulnérable par le conseil de tour, et l'inverse.
-- **Protozorreur** : Il meurt après 6 tours d'Infection d'affilée, pas 10.
-- Après une mise à jour, Rose attend le serveur en silence au lieu d'ouvrir une fenêtre devant le jeu.
+- **Débrief de combat** : Tes essais contre chaque boss, la vie qu'il lui restait à chaque fois et ce qui change, avant de recommencer et dans une page à part.
+- **Tours à revoir** : Après une défaite ou un boss, les tours où un autre coup aurait fait bien mieux, avec les sorts à lancer.
+- **Pitraille** : Prévenu quand elle est armée. Le moindre dégât la fait exploser et tue à 4 cases ; le conseil de tour ne la tape plus de près.
+- **Bilan de défaite** : Une mort d'un coup est expliquée, avec la vie qu'il te restait et le monstre en cause.
+- **Guide en direct du délock, étape par étape** : Hell Mina, Koumiho, Croqueleur, Torkélonia, Déchireuse, Vénérable, Guerre, Éclats de Kao, Vortex.
+- **Zones de danger** : Rose lit la force réelle de chaque monstre, renforts compris, et retient ce qu'il a vraiment enlevé pendant tes combats.
+- **Hôtel de vente** : Le lot où l'unité coûte le moins cher est indiqué.
+- **Consignes corrigées sur les sorts officiels** : Torkélonia, Guerre, Koumiho, Vénérable, Déchireuse.
+- **Boss invulnérables** : Un message du jeu mal lu effaçait des états au hasard. Rose ne conseille plus de taper un boss invulnérable.
+- **Vie des monstres** : Beaucoup de dégâts et de soins n'étaient pas comptés. Le conseil de tour sait enfin qui peut être achevé.
+- **Dialogues et préparation de combat** : Un objet du sac ou une vente était pris pour un changement de carte, et effaçait la bonne réponse ou la place de départ.
+- **Chat traduit** : Langue mieux reconnue sur les messages courts, et un message clair quand le quota gratuit du jour est atteint.
+- **Grotte Hesque** : Reconnue pendant le combat.
