@@ -1,5 +1,8 @@
-## Nouveautés 1.89.0
+## Nouveautés 1.90.0
 
-- **Mise en vente** — nouvel outil, à côté de l'Hôtel de vente : dans l'onglet Vente, coche 1, 10, 100 ou 1000 et le prix le plus bas moins 1 kama se copie tout seul. (Idée de Duke)
-- **Mécanique du Protozorreur** — la règle de chaque monstre, avec son image et le détail au survol (3 tours, 5 pour le boss).
-- **Mécanique** — le rappel reste affiché dans tout le donjon, plus seulement dans la salle du boss.
+- **Ocre d'Ambre** : Rose retient enfin chaque Malter, utilise l'Intuition fossile pour connaître leur sorte sans les retourner, et finit en bien moins de tours.
+- **Challenges** : affichés dès le placement, même quand les monstres jouent en premier, et sans attendre Internet.
+- **Butin des donjons** : après un passage à l'hôtel de vente, Rose ne range plus le butin sur la mauvaise carte.
+- **Mécanique** : Pinacle du Temple et Pantin des Blairouiche ajoutés, Cour Sombre et Kabahal complétés.
+- **Plus stable** : un outil en panne n'arrête plus Rose, et les réglages survivent à une coupure.
+- **Enregistrements** : les présentations de joueurs et annonces de guilde sont masquées avant l'envoi, comme le chat.
