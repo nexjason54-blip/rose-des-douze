@@ -1,8 +1,6 @@
-## Nouveautés 1.90.0
+## Nouveautés 1.90.1
 
-- **Ocre d'Ambre** : Rose retient enfin chaque Malter, utilise l'Intuition fossile pour connaître leur sorte sans les retourner, et finit en bien moins de tours.
-- **Challenges** : affichés dès le placement, même quand les monstres jouent en premier, et sans attendre Internet.
-- **Butin des donjons** : après un passage à l'hôtel de vente, Rose ne range plus le butin sur la mauvaise carte.
-- **Mécanique** : Pinacle du Temple et Pantin des Blairouiche ajoutés, Cour Sombre et Kabahal complétés.
-- **Plus stable** : un outil en panne n'arrête plus Rose, et les réglages survivent à une coupure.
-- **Enregistrements** : les présentations de joueurs et annonces de guilde sont masquées avant l'envoi, comme le chat.
+- **Mise en vente** : le cadre s'affiche dans l'onglet Vente, dès son ouverture, et plus dans l'onglet Achat.
+- **Mise en vente** : le prix suit les changements en direct, et Rose te prévient quand personne d'autre ne vend l'objet.
+- **Challenges et succès** : les couleurs du jeu, bleu pour un challenge, orange pour un succès de boss.
+- **Challenges** : deux défis de même image ne se cachent plus l'un l'autre.
