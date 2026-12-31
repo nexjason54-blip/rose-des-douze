@@ -1,20 +1,19 @@
-## Nouveautés 1.95.0
+## Nouveautés 1.96.0
 
-- **Almanax du jour** : L'offrande, son prix chez toi et le bonus, affichés à la connexion. Et la liste des 7, 14 ou 30 jours suivants pour tout préparer d'un coup.
-- **Journal** : Tes kamas, ton expérience, tes donjons finis et tes succès, jour après jour. Clique une barre pour revoir ce jour-là, un donjon pour son butin.
-- **Journal** : « Copier l'image » met ton résumé dans le presse-papiers, prêt à coller sur Discord. Ni pseudo ni serveur dessus.
-- **Page de chaque outil** : « En jeu » montre exactement ce qu'il affichera pendant une partie.
-- Un cadre perdu ou mal placé ? Un bouton le remet à sa place, et un autre dans les réglages les remet tous.
-- **Au clavier** : Écris pour chercher un outil, flèches et Page haut ou bas pour défiler, Retour arrière ou le bouton précédent de la souris pour revenir.
-- **Butin des donjons** : Le cumul ne compte plus que le donjon où tu es, avec le nombre de fois où il est fini. Il ne repart plus à zéro après une petite pause, et un bouton permet de le remettre à zéro.
-- **Cadres en jeu refaits comme ceux de Dofus** : Une vraie barre de titre à la largeur du cadre, un fond plein, un bord net.
-- **Combat tactique** : Le geste à faire maintenant en grand, les suivants en petit, dans l'ordre.
-- **Zones de danger** : Une seule zone par niveau de risque, sans croix sur chaque case. Les cases mortelles sont en rouge sombre.
-- **Moins de choses à l'écran** : Le butin s'efface pendant les combats, et les cadres encore vides se font tout petits.
-- La recherche trouve aussi les calculateurs depuis les outils, et l'inverse.
-- **Fenêtre de Rose beaucoup plus fluide** : Défilement, survols, interrupteurs et changements de page glissent sans à-coup.
-- Outils rangés par rubrique, avec le nombre d'outils actifs. Un outil actif se reconnaît à son cadre doré.
-- Vignettes plus claires, textes sans espace vide, tuiles alignées à toutes les tailles de fenêtre.
-- **Pages encore vides** : L'image de l'outil et ce qui va s'y afficher. Pendant un chargement, la forme de la liste apparaît tout de suite.
-- Avec deux comptes ouverts, un combat pouvait être rangé au mauvais endroit, et le cadre du butin disparaître quand l'autre perso changeait de carte.
-- **Butin** : Deux salles de la Grotte Hesque manquaient, et des combats de quête au Tertre du long sommeil et au Domaine Ancestral étaient pris pour des passages.
+- **« Je vais faire »** : Donjons, Quêtes ou Farm. Un clic allume les outils utiles et éteint les autres, « Mes choix » remet les tiens. Aussi avec un clic droit sur la rose, près de l'horloge.
+- **Tous les cadres en jeu s'agrandissent ou se réduisent** : Tire le coin en bas à droite, ou tourne la molette sur le titre. Le dessin ne change pas, et le texte reste net.
+- **Données du jeu** : Une copie commune arrive toute seule sur ton PC, images comprises, et elle est comparée à DofusDB chaque jour. Les pages s'ouvrent plus vite et DofusDB n'est presque plus sollicité.
+- **DofusDB en panne** : Les pages le disent et proposent de réessayer, au lieu de charger sans fin.
+- Guide de quêtes, débrief, mise en vente, forgemagie, élevage et boutiques : leur page montre maintenant le cadre tel qu'il sera en jeu, avec sa taille.
+- **Débrief** : Quand le boss meurt pour la première fois, la phrase le dit clairement.
+- **Réglages, Cadres en jeu** : Une taille pour tous d'un coup. Sur la page de chaque outil, la sienne.
+- **Guide de quêtes** : Les listes de courses se cochent toutes seules avec ce qu'il y a dans ton sac, et à chaque achat. Les consommables sont signalés, et ce que tu as déjà en banque aussi.
+- **Guide de quêtes** : Clique le nom d'un objet, d'un monstre, d'un PNJ, d'un donjon ou d'une quête pour le copier.
+- **Guide de quêtes, au choix dans ses réglages** : L'étape suivante s'affiche dès que le dernier /travel est copié, pendant que ton personnage marche.
+- **Guide de quêtes** : Les monstres vaincus sont comptés avec les compteurs du jeu, et les objets avec ce que tu as dans ton sac.
+- **Almanax, métiers et fabrications** : Ce que tu possèdes se met à jour à chaque objet gagné, acheté ou dépensé, sans rouvrir l'hôtel de vente.
+- **Guide de quêtes** : Ce qui est fait est coché et s'estompe, et tu vois où tu en es dans la quête.
+- **Guide de quêtes réduit** : Une seule ligne, ce qu'il faut faire maintenant. Clique le haut du panneau pour revoir tout le texte.
+- **Almanax du jour** : Allumé d'office. Deux minutes à la connexion, puis il s'efface.
+- **Premier lancement** : Une seule question au lieu des nouveautés de toutes les anciennes versions.
+- **Journal** : Tes essais contre les boss sont notés même quand Débrief de combat est éteint.

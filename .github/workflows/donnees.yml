@@ -1,0 +1,58 @@
+name: Préparer les données communes
+# Une seule copie des données de DofusDB pour tous les joueurs. Rien n'est refait tant que DofusDB n'a pas changé.
+on:
+  schedule:
+    - cron: "17 4 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: donnees
+jobs:
+  donnees:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 330
+    steps:
+      - name: Installer Mono
+        run: sudo apt-get update -qq && sudo apt-get install -y -qq mono-complete
+      - name: Préparer puis publier si DofusDB a changé
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          LC_ALL: C.UTF-8
+          # « non » : la copie ne contient que les textes et les chiffres, Rose prend les images chez DofusDB comme avant
+          IMAGES: "oui"
+        run: |
+          set -eu
+          mkdir -p app sortie
+          gh release download --pattern version.json --dir app
+          V=$(python3 -c "import json;print(json.load(open('app/version.json'))['version'])")
+          python3 -c "import sys;sys.exit(0 if tuple(map(int,sys.argv[1].split('.')))>=(1,96,0) else 1)" "$V" || { echo "Rose $V ne sait pas encore préparer les données."; exit 0; }
+          gh release download "v$V" --pattern "rose-des-douze-$V.exe" --dir app
+          echo "$(python3 -c "import json;print(json.load(open('app/version.json'))['sha256'])")  app/rose-des-douze-$V.exe" | sha256sum -c
+          # Chaque jour : DofusDB a-t-il changé ? (nombre d'éléments et dernière retouche de chaque collection)
+          # Le dimanche, ou à la main : tout est relu, au cas où une info aurait changé sans être signalée
+          mkdir -p avant
+          MARQUE="-"
+          if gh release download donnees --pattern donnees.json --pattern donnees.rose-donnees --dir avant 2>/dev/null; then
+            if [ "$(date -u +%u)" != 7 ] && [ "$GITHUB_EVENT_NAME" = schedule ]; then
+              MARQUE=$(python3 -c "import json;print(json.load(open('avant/donnees.json'))['marque'])")
+            fi
+          fi
+          mkdir -p config/RoseDesDouzeLauncher
+          if [ "$IMAGES" = non ]; then echo "donnees images=non" >> config/RoseDesDouzeLauncher/reglages.txt; fi
+          code=0
+          XDG_CONFIG_HOME="$PWD/config" mono "app/rose-des-douze-$V.exe" --donnees "$PWD/sortie" "$MARQUE" "$PWD/avant/donnees.rose-donnees" || code=$?
+          if [ "$code" = 3 ]; then
+            # Rien de neuf : seule la date de vérification avance
+            python3 -c "import json,time;d=json.load(open('avant/donnees.json'));d['verifie']=time.strftime('%Y-%m-%dT%H:%M:%SZ',time.gmtime());json.dump(d,open('avant/donnees.json','w'),separators=(',',':'))"
+            gh release upload donnees avant/donnees.json --clobber
+            exit 0
+          fi
+          [ "$code" = 0 ]
+          # « prerelease » : cette publication ne devient jamais « latest », réservée aux versions de l'appli
+          gh release view donnees >/dev/null 2>&1 || gh release create donnees --prerelease --latest=false --title "Données communes" --notes "Copie des données publiques de DofusDB. Rose la prend toute seule."
+          # Les images d'abord, la fiche en dernier : une copie à moitié envoyée n'est jamais prise
+          find sortie -name 'images-*.rose-donnees' -print0 | xargs -0 -r -n 10 gh release upload donnees --clobber
+          gh release upload donnees sortie/donnees.rose-donnees --clobber
+          gh release upload donnees sortie/donnees.json --clobber
