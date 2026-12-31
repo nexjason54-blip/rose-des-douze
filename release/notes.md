@@ -1,15 +1,20 @@
-## Nouveautés 1.94.0
+## Nouveautés 1.95.0
 
-- **Débrief de combat** : Tes essais contre chaque boss, la vie qu'il lui restait à chaque fois et ce qui change, avant de recommencer et dans une page à part.
-- **Tours à revoir** : Après une défaite ou un boss, les tours où un autre coup aurait fait bien mieux, avec les sorts à lancer.
-- **Pitraille** : Prévenu quand elle est armée. Le moindre dégât la fait exploser et tue à 4 cases ; le conseil de tour ne la tape plus de près.
-- **Bilan de défaite** : Une mort d'un coup est expliquée, avec la vie qu'il te restait et le monstre en cause.
-- **Guide en direct du délock, étape par étape** : Hell Mina, Koumiho, Croqueleur, Torkélonia, Déchireuse, Vénérable, Guerre, Éclats de Kao, Vortex.
-- **Zones de danger** : Rose lit la force réelle de chaque monstre, renforts compris, et retient ce qu'il a vraiment enlevé pendant tes combats.
-- **Hôtel de vente** : Le lot où l'unité coûte le moins cher est indiqué.
-- **Consignes corrigées sur les sorts officiels** : Torkélonia, Guerre, Koumiho, Vénérable, Déchireuse.
-- **Boss invulnérables** : Un message du jeu mal lu effaçait des états au hasard. Rose ne conseille plus de taper un boss invulnérable.
-- **Vie des monstres** : Beaucoup de dégâts et de soins n'étaient pas comptés. Le conseil de tour sait enfin qui peut être achevé.
-- **Dialogues et préparation de combat** : Un objet du sac ou une vente était pris pour un changement de carte, et effaçait la bonne réponse ou la place de départ.
-- **Chat traduit** : Langue mieux reconnue sur les messages courts, et un message clair quand le quota gratuit du jour est atteint.
-- **Grotte Hesque** : Reconnue pendant le combat.
+- **Almanax du jour** : L'offrande, son prix chez toi et le bonus, affichés à la connexion. Et la liste des 7, 14 ou 30 jours suivants pour tout préparer d'un coup.
+- **Journal** : Tes kamas, ton expérience, tes donjons finis et tes succès, jour après jour. Clique une barre pour revoir ce jour-là, un donjon pour son butin.
+- **Journal** : « Copier l'image » met ton résumé dans le presse-papiers, prêt à coller sur Discord. Ni pseudo ni serveur dessus.
+- **Page de chaque outil** : « En jeu » montre exactement ce qu'il affichera pendant une partie.
+- Un cadre perdu ou mal placé ? Un bouton le remet à sa place, et un autre dans les réglages les remet tous.
+- **Au clavier** : Écris pour chercher un outil, flèches et Page haut ou bas pour défiler, Retour arrière ou le bouton précédent de la souris pour revenir.
+- **Butin des donjons** : Le cumul ne compte plus que le donjon où tu es, avec le nombre de fois où il est fini. Il ne repart plus à zéro après une petite pause, et un bouton permet de le remettre à zéro.
+- **Cadres en jeu refaits comme ceux de Dofus** : Une vraie barre de titre à la largeur du cadre, un fond plein, un bord net.
+- **Combat tactique** : Le geste à faire maintenant en grand, les suivants en petit, dans l'ordre.
+- **Zones de danger** : Une seule zone par niveau de risque, sans croix sur chaque case. Les cases mortelles sont en rouge sombre.
+- **Moins de choses à l'écran** : Le butin s'efface pendant les combats, et les cadres encore vides se font tout petits.
+- La recherche trouve aussi les calculateurs depuis les outils, et l'inverse.
+- **Fenêtre de Rose beaucoup plus fluide** : Défilement, survols, interrupteurs et changements de page glissent sans à-coup.
+- Outils rangés par rubrique, avec le nombre d'outils actifs. Un outil actif se reconnaît à son cadre doré.
+- Vignettes plus claires, textes sans espace vide, tuiles alignées à toutes les tailles de fenêtre.
+- **Pages encore vides** : L'image de l'outil et ce qui va s'y afficher. Pendant un chargement, la forme de la liste apparaît tout de suite.
+- Avec deux comptes ouverts, un combat pouvait être rangé au mauvais endroit, et le cadre du butin disparaître quand l'autre perso changeait de carte.
+- **Butin** : Deux salles de la Grotte Hesque manquaient, et des combats de quête au Tertre du long sommeil et au Domaine Ancestral étaient pris pour des passages.
