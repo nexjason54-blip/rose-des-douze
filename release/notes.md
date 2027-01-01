@@ -1,9 +1,13 @@
-## Nouveautés 1.97.0
+## Nouveautés 1.98.0
 
-- **Tout s'affiche du premier coup** : Les images sont prises d'avance et les pages s'ouvrent déjà remplies. Dans Butin des donjons, plus de ressource sans image.
-- **Succès des boss, « Ce qu'il me reste »** : Tes donjons avec des succès manquants, les presque finis d'abord, et le /travel jusqu'à l'entrée.
-- **Succès des boss** : Une seule récompense de succès non réclamée faisait oublier à Rose tout ce que tu avais déjà validé.
-- **Petits personnages, et ceux qui ne portent aucun équipement** : Leur sac et leurs sorts sont lus, sans fausse alerte à la connexion.
-- **Sac et banque** : À l'hôtel de vente, Rose sait maintenant exactement ce qui est dans l'un et dans l'autre. Tout reprendre d'un coup à la banque est suivi aussi.
-- **Métiers, prix et butins** : Les noms des objets s'affichent aussitôt, sans « Objet numéro » le temps de les chercher.
-- Rose prend beaucoup moins de mémoire quand tu parcours des centaines d'objets.
+- **Métiers** : Les six métiers de mage. Quels objets forgemager, avec quelles runes, pour monter au moindre coût, et combien en prévoir pour être tranquille neuf fois sur dix.
+- **Métiers de mage, en jeu** : Coche « Me guider à l'atelier », pose l'objet du plan, et Rose te dit quelle rune mettre, combien de réussites il reste et quand changer d'objet.
+- **Coût de recette (BÊTA)** : Ouvre une recette dans le jeu, le prix de chaque ingrédient, le coût total et ce que vaut l'objet s'affichent.
+- **Groupe trouvé (BÊTA)** : Un son et les classes de tes équipiers dès que la recherche de groupe aboutit, même si Dofus est derrière une autre fenêtre.
+- Un prix vu à l'hôtel de vente depuis moins d'un jour remplace le prix moyen partout, même après un redémarrage.
+- **Métiers** : Quand tu gagnes un niveau, les étapes finies s'en vont et la suite ne change plus. « Recalculer » quand tu le veux.
+- **Forgemagie** : La meilleure rune de tout l'objet est encadrée, et les runes fusionnées d'un coup sont comptées dans le coût.
+- **Forgemagie** : Plus de « réussi, avec perte » annoncé quand rien sur l'objet ne peut payer la rune.
+- **Dès le premier lancement** : Les vignettes, les classes et les challenges ont leurs images, sans rien attendre d'Internet.
+- Les noms et les portraits des monstres s'affichent tout de suite, dans le Journal comme en jeu.
+- Un nombre et son unité ne sont plus coupés en deux par un retour à la ligne.
