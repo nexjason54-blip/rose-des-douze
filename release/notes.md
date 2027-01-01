@@ -1,9 +1,8 @@
-## Nouveautés 1.98.1
+## Nouveautés 1.99.0
 
-- **Comte Harebourg** : Le délock. Quand il ne reste que lui, Rose montre où te mettre, où placer un allié ou poser une invocation, puis où taper. Le tour pair et le tour impair sont reconnus.
-- **Comte Harebourg** : Alerte si ton coup l'enverrait dans un mur, si tu es dans sa croix, ou si quelqu'un est trop près pour utiliser une invocation.
-- **Comte Harebourg** : Plus de case hors de portée ou sans ligne de vue. Si rien n'est à portée, Rose te montre où te placer.
-- **Mise en vente** : Les prix ne s'affichaient pas dès que tu avais au moins un objet en vente. Ils sont là à chaque fois, même en cliquant sur un objet que tu vends déjà.
-- **Mise en vente** : Rose connaît tes offres. Il te dit quand tu n'es plus le moins cher, ne te fait plus baisser ton propre prix, et prévient deux jours avant la fin d'une offre.
-- **Mise en vente** : Ce que coûte la fabrication s'affiche sous les prix, en rouge si tu vendrais à perte.
-- **Hôtel de vente** : Les prix des équipements suivent les changements en direct.
+- **Portails** : Un nouvel outil pour les combats avec un Éliotrope, toi ou un allié. Le portrait de chaque ennemi est posé sur le portail à cliquer pour le toucher, et chaque portail indique où il mène.
+- **Portails** : Si tu es Éliotrope, les actions qui font taper le plus fort, numérotées dans l'ordre. Poser un portail, en traverser un pour changer le réseau, tout fermer, pousser un ennemi ou bouger, avec le gain de dégâts.
+- **Œil de Vortex** : Rose affiche l'heure, le monstre à tuer maintenant pour qu'il ne revienne plus, et combien de temps attendre pour les autres.
+- **Éliotrope** : Les effets réservés aux portails ne sont plus comptés deux fois dans les dégâts prévus.
+- **Assistant de classe** : Les trajets conseillés ne passent plus sur un portail ouvert.
+- Changer d'équipement ne déclenche plus l'alerte « Rose n'a pas pu lire ».
