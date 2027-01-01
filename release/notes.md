@@ -1,13 +1,9 @@
-## Nouveautés 1.98.0
+## Nouveautés 1.98.1
 
-- **Métiers** : Les six métiers de mage. Quels objets forgemager, avec quelles runes, pour monter au moindre coût, et combien en prévoir pour être tranquille neuf fois sur dix.
-- **Métiers de mage, en jeu** : Coche « Me guider à l'atelier », pose l'objet du plan, et Rose te dit quelle rune mettre, combien de réussites il reste et quand changer d'objet.
-- **Coût de recette (BÊTA)** : Ouvre une recette dans le jeu, le prix de chaque ingrédient, le coût total et ce que vaut l'objet s'affichent.
-- **Groupe trouvé (BÊTA)** : Un son et les classes de tes équipiers dès que la recherche de groupe aboutit, même si Dofus est derrière une autre fenêtre.
-- Un prix vu à l'hôtel de vente depuis moins d'un jour remplace le prix moyen partout, même après un redémarrage.
-- **Métiers** : Quand tu gagnes un niveau, les étapes finies s'en vont et la suite ne change plus. « Recalculer » quand tu le veux.
-- **Forgemagie** : La meilleure rune de tout l'objet est encadrée, et les runes fusionnées d'un coup sont comptées dans le coût.
-- **Forgemagie** : Plus de « réussi, avec perte » annoncé quand rien sur l'objet ne peut payer la rune.
-- **Dès le premier lancement** : Les vignettes, les classes et les challenges ont leurs images, sans rien attendre d'Internet.
-- Les noms et les portraits des monstres s'affichent tout de suite, dans le Journal comme en jeu.
-- Un nombre et son unité ne sont plus coupés en deux par un retour à la ligne.
+- **Comte Harebourg** : Le délock. Quand il ne reste que lui, Rose montre où te mettre, où placer un allié ou poser une invocation, puis où taper. Le tour pair et le tour impair sont reconnus.
+- **Comte Harebourg** : Alerte si ton coup l'enverrait dans un mur, si tu es dans sa croix, ou si quelqu'un est trop près pour utiliser une invocation.
+- **Comte Harebourg** : Plus de case hors de portée ou sans ligne de vue. Si rien n'est à portée, Rose te montre où te placer.
+- **Mise en vente** : Les prix ne s'affichaient pas dès que tu avais au moins un objet en vente. Ils sont là à chaque fois, même en cliquant sur un objet que tu vends déjà.
+- **Mise en vente** : Rose connaît tes offres. Il te dit quand tu n'es plus le moins cher, ne te fait plus baisser ton propre prix, et prévient deux jours avant la fin d'une offre.
+- **Mise en vente** : Ce que coûte la fabrication s'affiche sous les prix, en rouge si tu vendrais à perte.
+- **Hôtel de vente** : Les prix des équipements suivent les changements en direct.
