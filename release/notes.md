@@ -1,4 +1,4 @@
-## Nouveautés 1.99.6
+## Nouveautés 1.99.7
 
-- **Hôtel de vente** : La quantité ne compte plus ce qui est dans ta banque quand l'hôtel de vente ne propose que ton sac. Avec 9 objets sur toi, Rose propose bien 9 lots de 1.
-- **Hôtel de vente** : Quand une de tes autres offres n'est plus la moins chère, c'est écrit en bas du cadre, sans cacher le lot à poser.
+- **Hôtel de vente** : La quantité suit les deux cases en bas de l'inventaire. Banque et havre-sac comptent quand ils sont cochés, et seulement là.
+- **Hôtel de vente** : Le dernier objet vendu depuis la banque disparaît tout de suite du compte.
