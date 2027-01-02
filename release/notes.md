@@ -1,5 +1,4 @@
-## Nouveautés 1.99.9
+## Nouveautés 1.99.10
 
-- **Partage et Chacun son monstre** : Rose te dit si tu dois encore achever un monstre, ou pour qui le laisser. Le compagnon est compté.
-- **Challenges** : Des mots à la place des lettres peu claires, comme « Achève à l'arme » ou « Ne soigne que toi-même ».
-- **En ligne de mire** : Une invocation ennemie en vue suffit, Rose ne te dit plus que tu es mal placé.
+- **Guides de boss** : Quand tu entres chez un boss qui a un guide et que l'outil Mécanique des boss est éteint, Rose te le signale. Une fois par boss, trois fois en tout.
+- **Missiz Frizz** : Rose tient compte du monstre collé à toi quand tu prends une congère, et des murs qui bloquent une poussée en diagonale. La case d'arrivée annoncée est la bonne.
