@@ -1,5 +1,5 @@
-## Nouveautés 1.99.8
+## Nouveautés 1.99.9
 
-- **Challenges** : Avant le combat, quand le jeu propose deux challenges, Rose affiche le bonus et le taux de réussite de chacun, et conseille celui qui rapporte le plus en moyenne. Les taux s'adaptent à tes propres combats.
-- **Hôtel de vente** : Plus rien en stock, mais une de tes offres n'est plus la moins chère ? Auto copie le prix pour la baisser.
-- **Hôtel de vente** : Quand tu changes le prix de plusieurs offres d'un coup, Rose suit toutes les offres.
+- **Partage et Chacun son monstre** : Rose te dit si tu dois encore achever un monstre, ou pour qui le laisser. Le compagnon est compté.
+- **Challenges** : Des mots à la place des lettres peu claires, comme « Achève à l'arme » ou « Ne soigne que toi-même ».
+- **En ligne de mire** : Une invocation ennemie en vue suffit, Rose ne te dit plus que tu es mal placé.
