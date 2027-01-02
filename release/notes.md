@@ -1,6 +1,7 @@
-## Nouveautés 1.99.11
+## Nouveautés 1.99.12
 
-- **Guides de boss en direct** : Le Kralamoure, Ben le Ripate, le Mansot Royal, l'Obsidiantre, le Tengu Givrefoux, le Shogun Tofugawa et Dazak ont leur guide tour par tour. Il te dit quoi faire pour les ouvrir, et quand taper.
-- **Kralamoure** : La fiche est complétée. Il faut une invocation à côté de chaque tentacule, et jamais un joueur à côté du Primaire.
-- **Positions en combat** : Quand un Pandawa porte ou lance quelqu'un, ou quand deux combattants échangent leur place, Rose sait maintenant où est chacun.
-- **Donjons Aventure** : Les 11 salles affichent la fiche de leur boss.
+- **Danger** : Les dégâts annoncés sont plus justes. Les sorts en % de vie, les sorts en chaîne et ceux qui changent selon l'état du monstre sont enfin comptés, et tes protections aussi.
+- **Conseil de classe** : Rose garde tes meilleurs sorts, même quand ta barre en compte plus de 16. Avant, elle oubliait les derniers.
+- **Sorts de zone** : Ceux qui frappent autour d'une case ou le long d'un trajet sont pris en compte dès le premier lancer, et la perte de dégâts par case est celle de chaque sort.
+- **Bellaura** : Rose sait l'étendre à toute la carte quand ça vaut le coup, puis enchaîner avec tes gros sorts.
+- **Sauts** : Rose peut te proposer un saut qui ne touche personne, juste pour arriver au contact du groupe.
