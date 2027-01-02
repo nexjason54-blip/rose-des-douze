@@ -1,4 +1,5 @@
-## Nouveautés 1.99.7
+## Nouveautés 1.99.8
 
-- **Hôtel de vente** : La quantité suit les deux cases en bas de l'inventaire. Banque et havre-sac comptent quand ils sont cochés, et seulement là.
-- **Hôtel de vente** : Le dernier objet vendu depuis la banque disparaît tout de suite du compte.
+- **Challenges** : Avant le combat, quand le jeu propose deux challenges, Rose affiche le bonus et le taux de réussite de chacun, et conseille celui qui rapporte le plus en moyenne. Les taux s'adaptent à tes propres combats.
+- **Hôtel de vente** : Plus rien en stock, mais une de tes offres n'est plus la moins chère ? Auto copie le prix pour la baisser.
+- **Hôtel de vente** : Quand tu changes le prix de plusieurs offres d'un coup, Rose suit toutes les offres.
